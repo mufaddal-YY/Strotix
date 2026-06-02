@@ -74,6 +74,7 @@ export function Header() {
             }`}
           >
             ISO 9001:2015
+            {/*  */}
           </span>
         </Link>
 

@@ -26,6 +26,10 @@ const industryLinks = [
   { label: "Agrochemical", href: "/industries/agrochemical-raw-materials" },
 ];
 
+const certifications = {
+  fssaiLicenseNumber: "11526996000394",
+};
+
 export function Footer() {
   return (
     <footer className="bg-[#111d3d] px-5 pb-6 pt-14 text-white sm:px-8 lg:px-10">
@@ -43,6 +47,23 @@ export function Footer() {
           <p className="mt-2 text-xs font-bold uppercase tracking-[0.18em] text-primary">
             ISO 9001:2015
           </p>
+          <div className="mt-4 flex max-w-xs items-center gap-3 rounded-lg border border-white/12 bg-white p-3 text-secondary">
+            <Image
+              src="/certifications/fssai-logo.jpg"
+              alt="FSSAI"
+              width={115}
+              height={105}
+              className="h-11 w-auto shrink-0 object-contain"
+            />
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.14em]">
+                FSSAI Licensed
+              </p>
+              <p className="mt-1 text-xs font-semibold">
+                Licence No. {certifications.fssaiLicenseNumber}
+              </p>
+            </div>
+          </div>
           <p className="mt-5 max-w-sm text-sm leading-6 text-white/65">
             {contactDetails.tagline} Industrial sourcing support for regulated
             and non-regulated industries across India and global markets.

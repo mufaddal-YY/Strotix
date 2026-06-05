@@ -1,4 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
+import { ClientLogos } from "@/components/common/client-logos";
 import { CtaSection } from "@/components/common/cta-section";
 import { CatalogDialogProvider } from "@/components/common/catalog-download";
 import { FloatingActions } from "@/components/common/floating-actions";
@@ -38,6 +39,7 @@ export default function RootLayout({ children }) {
           <CatalogDialogProvider>
             <Header />
             {children}
+            <ClientLogos />
             <CtaSection />
             <Footer />
             <FloatingActions />

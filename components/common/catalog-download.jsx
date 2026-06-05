@@ -18,7 +18,7 @@ export function CatalogDialogProvider({ children }) {
 
   function handleSubmit(event) {
     event.preventDefault();
-    window.open("/catalog.pdf", "_blank", "noopener,noreferrer");
+    window.open("/catalogue.pdf", "_blank", "noopener,noreferrer");
     event.currentTarget.reset();
     setOpen(false);
   }

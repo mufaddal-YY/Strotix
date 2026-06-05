@@ -21,16 +21,14 @@ const navLinkClassName =
 export function Header() {
   const pathname = usePathname();
   const [isFloating, setIsFloating] = useState(false);
-  const showFloatingHeader = pathname === "/" && isFloating;
+  const showFloatingHeader = isFloating;
 
   useEffect(() => {
-    if (pathname !== "/") {
-      return;
-    }
-
     function updateHeader() {
       const hero = document.querySelector("[data-hero-banner]");
-      setIsFloating(hero ? window.scrollY >= hero.offsetHeight : false);
+      setIsFloating(
+        hero ? window.scrollY >= hero.offsetHeight : window.scrollY > 24
+      );
     }
 
     const frame = window.requestAnimationFrame(updateHeader);

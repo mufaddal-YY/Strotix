@@ -27,11 +27,11 @@ export function CompanyOverview() {
   return (
     <section className="bg-secondary px-5 py-16 text-secondary-foreground sm:px-8 sm:py-20 lg:px-10 lg:py-24">
       <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[minmax(300px,0.85fr)_minmax(0,1.15fr)] lg:items-center lg:gap-14">
-        <div data-reveal="scale" className="relative min-h-[520px] overflow-hidden rounded-3xl border border-white/15 bg-white/10">
+        <div data-reveal="scale" className="relative min-h-[640px] overflow-hidden rounded-3xl border border-white/15 bg-white/10">
           <div className="absolute inset-0">
             <Image
-              src="/what we do.png"
-              alt="Industrial sourcing and procurement support"
+              src="/about us.jpg"
+              alt="Professional partnership discussion in a healthcare setting"
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"
               className="object-cover transition-transform duration-700 hover:scale-105"
